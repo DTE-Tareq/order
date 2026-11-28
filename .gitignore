@@ -1,0 +1,6 @@
+/.tareq/*
+__pycache__
+*.pyc
+*.mypy_cache
+*.idea
+*.db
